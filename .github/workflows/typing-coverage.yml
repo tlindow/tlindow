@@ -2,11 +2,17 @@ name: Typing coverage
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
   push:
     branches: [main]
 
 jobs:
   coverage-bar:
+    if: github.event_name == 'push' || github.event.pull_request.draft == false
+    # Supersede older checks on the same PR. Each main push runs independently.
+    concurrency:
+      group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+      cancel-in-progress: true
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
