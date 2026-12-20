@@ -10,13 +10,13 @@
     <a href="https://www.linkedin.com/in/tlindow/"><img src="https://img.shields.io/badge/LinkedIn-Tyler%20Lindow-FACC15?style=flat-square&logo=linkedin&logoColor=000" alt="LinkedIn" /></a>
     <a href="https://github.com/lindow-labs"><img src="https://img.shields.io/badge/Org-lindow--labs-2D5A3D?style=flat-square&logo=github&logoColor=white" alt="lindow-labs org" /></a>
     <a href="./exercises/README.md"><img src="https://img.shields.io/badge/Technical%20Labs-exercises%2F-4ADE80?style=flat-square&logo=git&logoColor=000" alt="Technical Labs" /></a>
-    <img src="https://img.shields.io/badge/Typing%20Coverage-10.76%25%20PASS%20(%E2%89%A510%25)-10B981?style=flat-square" alt="Typing Coverage 10.76% PASS" />
+    <img src="https://img.shields.io/badge/Typing%20Coverage-10.64%25%20PASS%20(%E2%89%A510%25)-10B981?style=flat-square" alt="Typing Coverage 10.64% PASS" />
   </p>
 </div>
 
 <!-- coverage-bar:start -->
 ```text
-█████████░ 89.24% AI · 10.76% hand
+█████████░ 89.36% AI · 10.64% hand
 ```
 <!-- coverage-bar:end -->
 <sub>Generated from the typing-coverage linter. Regenerate with <code>make coverage-bar</code>.</sub>
@@ -62,7 +62,7 @@ Grew and led teams of up to 9 engineers across Affirm's merchant and partner pla
 3. **Capture the why.** Decisions, trade-offs and context belong next to the code, so the next engineer (or agent) inherits the reasoning and not just the diff.
 4. **The Embodiment Axiom**  
    > *"As software engineers, typing IS learning. When we type, we embody the code, the software. If we outsource our typing, we outsource our learning."*  
-   *Enforced via pre-commit linter ([`scripts/check_typing_coverage.py`](./scripts/check_typing_coverage.py)): commits fail if hand-typed coverage drops below 10%.*
+   *[GitHub Actions](./.github/workflows/typing-coverage.yml) verifies the profile bar and requires at least 10% hand-typed code.*
 
 ---
 

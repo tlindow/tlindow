@@ -1,10 +1,15 @@
 name: 01 Checks · Verify hand-typed code coverage
+run-name: Typing coverage · ${{ github.sha }}
 
 on:
   pull_request:
     types: [opened, synchronize, reopened, ready_for_review]
   push:
     branches: [main]
+
+permissions:
+  contents: read
+  actions: read
 
 jobs:
   coverage-bar:
@@ -13,8 +18,37 @@ jobs:
     concurrency:
       group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
       cancel-in-progress: true
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
     steps:
+      # On a PR, github.sha identifies the tested merge, even if the PR is
+      # later squashed. The full tree also covers the workflow and linter.
+      - name: Look for the same tree in a successful PR run
+        if: github.event_name == 'push'
+        id: previous
+        uses: actions/github-script@v7
+        continue-on-error: true
+        with:
+          script: |
+            const repo = context.repo;
+            const { data } = await github.rest.actions.listWorkflowRuns({
+              ...repo, workflow_id: 'typing-coverage.yml',
+              event: 'pull_request', status: 'success', per_page: 1
+            });
+            const run = data.workflow_runs[0];
+            if (run?.head_repository?.id !== context.payload.repository.id) return;
+            const sha = /^Typing coverage · ([0-9a-f]{40})$/.exec(run.display_title)?.[1];
+            if (!sha) return;
+            const tree = async commit_sha =>
+              (await github.rest.git.getCommit({ ...repo, commit_sha })).data.tree.sha;
+            if (await tree(sha) === await tree(context.sha)) {
+              core.info('Reusing the exact tree verified in ' + run.html_url);
+              core.setOutput('verified', 'true');
+            }
       - uses: actions/checkout@v4
+        if: steps.previous.outputs.verified != 'true'
+        with:
+          persist-credentials: false
       - name: Check measured coverage and the generated bar
+        if: steps.previous.outputs.verified != 'true'
         run: make coverage-bar-check

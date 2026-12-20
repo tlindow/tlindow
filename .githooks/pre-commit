@@ -6,6 +6,9 @@
 
 set -eo pipefail
 
+# Only for a human's opt-in, local typing practice. Agent checkouts use CI.
+[ "$(git config --local --bool --get typing.practiceHook || true)" = true ] || exit 0
+
 REPO_ROOT="$(git rev-parse --show-toplevel)"
 LINTER="$REPO_ROOT/scripts/check_typing_coverage.py"
 
