@@ -62,7 +62,7 @@ Grew and led teams of up to 9 engineers across Affirm's merchant and partner pla
 3. **Capture the why.** Decisions, trade-offs and context belong next to the code, so the next engineer (or agent) inherits the reasoning and not just the diff.
 4. **The Embodiment Axiom**  
    > *"As software engineers, typing IS learning. When we type, we embody the code, the software. If we outsource our typing, we outsource our learning."*  
-   *Enforced via pre-commit linter ([`scripts/check_typing_coverage.py`](./scripts/check_typing_coverage.py)): commits fail if hand-typed coverage drops below 10%.*
+   *[GitHub Actions](./.github/workflows/typing-coverage.yml) verifies the profile bar and requires at least 10% hand-typed code.*
 
 ---
 
