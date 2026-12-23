@@ -98,7 +98,7 @@ def get_files_to_check(mode: str = "staged", repo_root: Path | None = None) -> l
     valid_files = []
     for f in all_files:
         p = Path(f)
-        if p.suffix.lower() in IGNORED_EXTENSIONS or p.name in IGNORED_FILENAMES:
+        if p.suffix.lower() in IGNORED_EXTENSIONS or p.name in IGNORED_FILENAMES or f.startswith("resume/"):  # a document, not code
             continue
         valid_files.append(f)
     return sorted(valid_files)

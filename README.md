@@ -6,7 +6,7 @@
   <p><strong>Tyler Lindow (@tlindow)</strong> · Engineering Manager, Applied AI · Founder of Tinker</p>
 
   <p>
-    <a href="https://lindowlabs.dev/"><img src="https://img.shields.io/badge/Site-lindowlabs.dev-4F46E5?style=flat-square&logo=google-chrome&logoColor=white" alt="lindowlabs.dev" /></a>
+    <a href="https://lindowlabs.dev/"><img src="https://img.shields.io/badge/Site-lindowlabs.dev-4F46E5?style=flat-square&logo=google-chrome&logoColor=white" alt="lindowlabs.dev" /></a> <a href="./resume/Tyler_Lindow_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-2D5A3D?style=flat-square" alt="Resume (PDF)" /></a>
     <a href="https://www.linkedin.com/in/tlindow/"><img src="https://img.shields.io/badge/LinkedIn-Tyler%20Lindow-FACC15?style=flat-square&logo=linkedin&logoColor=000" alt="LinkedIn" /></a>
     <a href="https://github.com/lindow-labs"><img src="https://img.shields.io/badge/Org-lindow--labs-2D5A3D?style=flat-square&logo=github&logoColor=white" alt="lindow-labs org" /></a>
     <a href="./exercises/README.md"><img src="https://img.shields.io/badge/Technical%20Labs-exercises%2F-4ADE80?style=flat-square&logo=git&logoColor=000" alt="Technical Labs" /></a>
@@ -35,11 +35,11 @@
 
 ### 🛠️ Building: Tinker
 
-Tinker collects the prompts people write across their AI tools in one place and measures how their understanding changes.
+Tinker turns your own GitHub code into lessons: you explain how it works, and your answers become commits on a pull request.
 
-- Live on web, Mac and iOS (TestFlight), with Anthropic API tool-use chat over lesson code.
-- Its own MCP server plus a Claude Code capture hook feed one reviewable prompt history, with pause and delete controls. Prompt collection launched in beta on Nov 8, 2026.
-- Evals set the direction: a single-interaction learner model scored 55.8% on 2,303 cases from a public student dataset, about level with Bayesian Knowledge Tracing and behind stronger baselines, so Tinker was rebuilt as an agent evaluated on tool-call traces across sequences of prompts.
+- Live on web, Mac and iOS (TestFlight). A Claude Agent SDK worker writes and tests code changes in an isolated sandbox, and you decide what to merge.
+- Runs on models from Anthropic, OpenAI and xAI with automatic fallback, and has its own MCP server with OAuth.
+- Evals set the direction: a concept-tracking model scored 55.8% on 2,303 cases from a public education dataset, below a standard baseline (56.8%), so tracking is used to evaluate lesson flows rather than to grade answers.
 
 Code lives in the [lindow-labs](https://github.com/lindow-labs) org.
 
@@ -81,7 +81,7 @@ Personal system-design and craft labs. Practice, not production work.
 
 ```bash
 export WORKFLOW="Mac + Cursor + Claude Code"
-export AI="Anthropic API • MCP • evals before features"
+export AI="Anthropic API • Claude Agent SDK • MCP • evals before features"
 export HOSTING="Vercel"
 export FRONTEND="Next.js • React • TypeScript"
 export DATA_WAREHOUSE="Snowflake"

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tyler Lindow - Resume</title>
+<style>
+/* calt is off so resume parsers read phone numbers and dates in full. */
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { background: #FFFDF7; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { background: #FFFDF7; color: #1F1D1A; font: 400 8.5pt/1.45 Inter, sans-serif; padding: 0.3in 0.42in 0.25in; font-feature-settings: "calt" 0; }
+h1 { font: 600 18pt/1.1 Fraunces, serif; letter-spacing: -0.02em; color: #2D5A3D; }
+.sub { font-size: 8.2pt; font-weight: 600; letter-spacing: 0.1em; color: #2D5A3D; line-height: 1.45; margin-top: 2.4px; }
+.contact { font-size: 8pt; color: #736E67; margin-top: 12px; line-height: 1.5; }
+a { color: inherit; text-decoration: underline; }
+.summary { margin-top: 6.8px; }
+h2 { font: 600 11.5pt/1.2 Fraunces, serif; margin-top: 10.9px; padding-bottom: 2.5pt; border-bottom: 1px solid #E6E2D8; break-after: avoid; }
+h2 + ul { margin-top: 3.4px; }
+.role { margin-top: 8.8px; }
+.role + .role { margin-top: 9.4px; }
+h3 { font-size: 9.2pt; font-weight: 600; line-height: 1.3; margin-bottom: 1.4px; break-after: avoid; }
+h3 i { font-style: normal; font-weight: 400; color: #736E67; }
+h3 span { font-weight: 500; color: #4F46E5; }
+.meta { font-size: 8pt; color: #736E67; line-height: 1.45; break-after: avoid; }
+.scope { margin: 3.6px 0 2.4px; padding: 3.6pt 6.6pt; border-radius: 6px; background: linear-gradient(120deg, #FEF3F5 0%, #FFF6E8 22%, #FFFBE0 42%, #EFFDF0 62%, #F1F8FA 80%, #F7F4FA 100%); break-inside: avoid; break-after: avoid; }
+.scope b { font-size: 7.2pt; font-weight: 700; letter-spacing: 0.08em; margin-right: 2px; }
+ul { list-style: none; }
+li { line-height: 1.43; padding-left: 11px; margin-bottom: 1.93px; break-inside: avoid; }
+li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 6px 0 -10px; vertical-align: 1px; border-radius: 50%; background: #2D5A3D; }
+li b { font-weight: 700; }
+.role.newpage { break-before: page; margin-top: 0; padding-top: 30px; }
+.nb { white-space: nowrap; }
+h3 .nb { font: inherit; color: inherit; }
+</style>
+</head>
+<body>
+<header>
+<h1>Tyler Lindow</h1>
+<p class="sub">ENGINEERING MANAGER | FORWARD DEPLOYED ENGINEERING</p>
+<p class="contact">San Diego, CA &nbsp;|&nbsp; Relocating: San Francisco, Seattle, New York, Los Angeles<br><!--PHONE--><a href="mailto:tyler@lindowlabs.dev">tyler@lindowlabs.dev</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/tlindow">linkedin.com/in/tlindow</a> &nbsp;|&nbsp; <a href="https://github.com/tlindow">github.com/tlindow</a></p>
+</header>
+<p class="summary">Engineering manager with 6+ years working directly with merchants, partners and their developers to get integrations live and keep them running. Started as the technical liaison for 300+ merchants integrating Affirm checkout, then grew and led a team of up to 9 engineers across Affirm's merchant and partner platforms: running enterprise incident communications, cutting outage detection from ~1 hour to under 5 minutes and unblocking the QuickBooks Payments launch. Now a solo founder building Tinker, an AI product that helps engineers understand their own codebase, hands-on with the Anthropic API, Claude Agent SDK and MCP.</p>
+<h2>Professional Experience</h2>
+<section class="role">
+<h3>Founder <i>|</i> <span>Lindow Labs</span></h3>
+<p class="meta">San Diego, CA &nbsp;|&nbsp; Mar 2026 - Present &nbsp;|&nbsp; <a href="https://lindowlabs.dev/">lindowlabs.dev</a></p>
+<p class="scope"><b>SCOPE:</b> Solo founder of Tinker, an AI product that turns engineers' own GitHub code into lessons on how it works. Their answers become commits on a pull request. I do the customer conversations, product design and engineering myself.</p>
+<ul>
+<li><b>Forward deployed with founders:</b> Ran 87 in-person founder conversations across San Francisco, New York and Los Angeles from Mar to Jul 2026 and reached 28 users and 6 paying customers for an earlier AI pitch-writing tool, then rebuilt it as Tinker.</li>
+<li><b>Coding agent for GitHub repos:</b> Shipped lessons that draft a pull request on the engineer's own repo and add commits as they answer (Dec 2026). A Claude Agent SDK worker edits code and tests in one sandbox, tests run in another with no network access, and a change that fails its tests is never pushed. The engineer decides when to merge, and a lesson uses plan credits only then.</li>
+<li><b>Applied AI:</b> Built Tinker on web, Mac and iOS (TestFlight beta), plus its own MCP server with OAuth. It runs on models from Anthropic, OpenAI and xAI, with automatic fallback when a provider fails.</li>
+<li><b>Production engineering:</b> Moved Tinker's production Postgres database from Neon to PlanetScale after rehearsing the copy on the real target. Set up delivery so AI agents write code and tests and GitHub Actions runs every check: the median user-facing feature reaches production ~36 minutes after its first prompt (53 timed features, Dec 2026).</li>
+<li><b>Model evaluations:</b> Built an automated test system where AI simulates people working through lessons. Switching to another company's model when the person got unstuck, keeping the same lesson history, got them to the next concept ~0.8 turns sooner (statistically significant across 102 paired simulated lessons). I decided to make models interchangeable within lesson flows.</li>
+<li><b>Concept-tracking evaluation:</b> Benchmarked my concept-tracking model on 2,303 cases from a public education dataset. It was right 55.8% of the time, just below a standard baseline (56.8%) and well below simple machine learning models (~71%). I decided to use it to evaluate lesson flows rather than to grade whether answers are correct.</li>
+</ul>
+</section>
+<section class="role">
+<h3>Software Engineering Manager, Merchant Engineering <i>|</i> <span>Affirm</span></h3>
+<p class="meta">San Diego, CA (Remote) &nbsp;|&nbsp; Mar 2025 - Feb 2026 (role eliminated)</p>
+<p class="scope"><b>SCOPE:</b> Merchant Advocacy Engineering (formerly developer support), a product engineering team with Design and Content: 9 software engineers at peak (2 Staff, 2 SWE II, 4 SWE I, 1 contractor). Owned Merchant Portal (React, TypeScript), the merchant-facing API-key and transaction-view surface for merchants on ecommerce platforms or direct API, with ~5K merchant sign-ups monthly.</p>
+<ul>
+<li><b>Incident Communications for enterprise merchants:</b> Raised enterprise merchant emails sent within the 15-minute SLA during incidents from near zero to ~70%. Built a web tool showing responders which enterprise merchants to email and when, plus Rootly automations in incident Slack channels; ran Partner Engineering on-call across my team and ~10 Technical Account Management engineers.</li>
+<li><b>QuickBooks Payments partnership (Intuit onboarding fix):</b> Unblocked Affirm's launch as QuickBooks Payments' exclusive pay-over-time partner, stalled since November 2025 by a Merchant Portal onboarding bug. Prioritized and staffed the fix and joined engineers after hours while on-call to diagnose it live; my team shipped 3 production fixes and the partnership ramped in Q1 2026.</li>
+<li><b>Merchant Portal reliability:</b> Raised Merchant Portal uptime (availability) from ~99.7% to 99.9% in Q4 2025 (about two-thirds less downtime) with zero BFCM incidents by leading my team in moving its reads off Snowflake onto the merchant data platform's read-replica RPCs, fixing mislabeled 5xx codes and adding Chronosphere dashboards and on-call alerting.</li>
+<li><b>Shift to building:</b> Raised roadmap engineering time (vs. support work) from ~10-20% to 50%+ by coaching Tier-2 support to self-serve in Snowflake and work directly with ecommerce platform teams, and by moving from sprints to Kanban; the freed capacity funded the SLA reporting handoff to SRE and the QuickBooks Payments partnership.</li>
+<li><b>Merchant domain architecture review:</b> Led a Q3 2025 review across Partner APIs, Merchant Risk and Merchant Data Platform, aligning directors and principal/staff engineers on data ownership. The leadership readout led Affirm to consolidate Merchant Risk and Merchant Advocacy under one EM, move developer-support engineers into SRE, and add PM investment in direct merchant problems.</li>
+<li><b>People leadership:</b> Raised the performance bar by coaching two underperformers, including a tech lead, through to exit and moving a third engineer to a better-fit team, leaving a team that shipped the Merchant Portal reliability work and the QuickBooks Payments partnership.</li>
+</ul>
+</section>
+<section class="role newpage">
+<h3>Developer Support Engineering Manager, Partner Engineering <i>|</i> <span>Affirm</span></h3>
+<p class="meta">San Diego, CA (Remote) &nbsp;|&nbsp; Jul 2021 - Mar 2025</p>
+<p class="scope"><b>SCOPE:</b> Grew the team from 1 to 9 engineers (all SWEs by early 2025), building and running tooling for Affirm's merchant and partner integrations: per-merchant observability and alerting, Snowflake availability reporting for the Amazon partnership, and partner REST API and webhook support.</p>
+<ul>
+<li><b>Merchant observability:</b> Cut outage detection at higher-transaction merchants from ~1 hour on average to under 5 minutes by leading per-merchant dashboards and alerting across ~20+ key accounts.</li>
+<li><b>Amazon availability reporting:</b> Led my team in building the Snowflake availability report that met Amazon's partnership requirements for Affirm's flagship partner (21% of GMV in FY2024). It became the baseline for the VP of Engineering's spring 2025 reliability sprint, and I supported Amazon from before its August 2021 launch.</li>
+<li><b>Team building:</b> Hired 4 engineers (2 developer support engineers and 2 SWEs, one in Poland) through interview rubrics and hiring decisions I owned, and integrated 5 engineers who joined through reorgs.</li>
+<li><b>Merchant Portal SLA reports:</b> Cut monthly report turnaround from ~2 weeks to ~1 week by leading an SLA reporting feature in Merchant Portal (released late 2024 to early 2025) that let Technical Account Managers share SLA reports directly with merchants. As tech lead, wrote the tech spec the whole team built from, since it had no Staff engineers yet.</li>
+<li><b>People development:</b> 2 promotions, including a junior engineer to intermediate in ~1 year who then moved into product engineering. Team engagement 9/10 (Affirm averaged 7.8-8.3); ran monthly career-growth reviews across the 9-engineer team.</li>
+</ul>
+</section>
+<section class="role">
+<h3>Developer Support Engineer, Partner Engineering <i>|</i> <span>Affirm</span></h3>
+<p class="meta">San Francisco, CA (Hybrid) &nbsp;|&nbsp; Sep 2019 - Jul 2021</p>
+<p class="scope"><b>SCOPE:</b> Served as the technical liaison for 300+ SMB merchants integrating Affirm checkout across Shopify, Magento, WooCommerce and Salesforce Commerce Cloud, turning integration defects into platform fixes.</p>
+<ul>
+<li><b>Customer integration support and feedback loop:</b> Team ticket load cut 10-20% at first and ~50% by the time I left. Built Snowflake ETL pipelines to cluster integration defects, turned developer feedback into platform fixes, and routed integration tickets to the ecommerce plugin team.</li>
+</ul>
+</section>
+<h2>Earlier Experience</h2>
+<ul>
+<li><b>Lead Software Engineering Immersive Resident</b> | Galvanize / Hack Reactor (2019): onboarding and code review for ~20 students.</li>
+<li><b>Experience Development Specialist &amp; Prototyping Studio Coordinator</b> | The Tech Interactive (2017 - 2019): 400+ workshop visitors.</li>
+<li><b>Design Code Build Instructor</b> | Computer History Museum (2017 - 2018): workshops for 1,000+ students and volunteers.</li>
+</ul>
+<h2>Education</h2>
+<ul>
+<li><b>Northwestern University</b> | Learning Sciences graduate coursework (Evanston, IL)</li>
+<li><b>University of California, San Diego</b> | B.S. NanoEngineering, Cum Laude (La Jolla, CA)</li>
+<li><b>Software engineering</b> | Hack Reactor Advanced Software Engineering Immersive; Deep Atlas Applied AI &amp; ML residency (Nov 2025)</li>
+</ul>
+<h2>Skills &amp; Toolkits</h2>
+<ul>
+<li><b>Technical Toolkit:</b> TypeScript, Claude (Anthropic API tool use, Agent SDK), MCP (Model Context Protocol), LLM prompt and model testing, Prisma, Python, JavaScript, React, Next.js, Node.js, Snowflake, SQL, Postgres, ETL Pipelines, REST APIs, Webhooks, CI/CD (GitHub Actions), Git/GitHub, observability (Chronosphere), Rootly, agentic coding (Claude Code, Cursor)</li>
+<li><b>Leadership &amp; Management:</b> Performance management &amp; promotions, org design / domain boundaries, mentorship, incident management, production readiness (observability, alerting, on-call)</li>
+<li><b>Integrations:</b> Partner Engineering, merchant and partner integrations (Shopify, Magento, WooCommerce, SFCC, REST APIs, webhooks), technical account support, incident communications, ETL and data pipelines</li>
+</ul>
+</body>
+</html>
