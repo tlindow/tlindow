@@ -35,11 +35,11 @@
 
 ### 🛠️ Building: Tinker
 
-Tinker turns your own GitHub code into lessons: you explain how it works, and your answers become commits on a pull request.
+Tinker is a developer tool for onboarding enterprise engineering teams. Engineers learn a codebase by answering questions on their team's own GitHub repositories, and their answers become commits on a pull request.
 
-- Live on web, Mac and iOS (TestFlight). A Claude Agent SDK worker writes and tests code changes in an isolated sandbox, and you decide what to merge.
+- Live on web, Mac and iOS (TestFlight). A Claude Agent SDK worker writes and tests code changes in an isolated sandbox, and the engineer decides what to merge.
 - Runs on models from Anthropic, OpenAI and xAI with automatic fallback, and has its own MCP server with OAuth.
-- Evals set the direction: a concept-tracking model scored 55.8% on 2,303 cases from a public education dataset, below a standard baseline (56.8%), so tracking is used to evaluate lesson flows rather than to grade answers.
+- Evals set the direction: a concept-tracking model scored 55.8% on 2,303 cases from a public education dataset, below a standard baseline (56.8%), so tracking is used to evaluate onboarding flows rather than to grade answers.
 
 Code lives in the [lindow-labs](https://github.com/lindow-labs) org.
 
