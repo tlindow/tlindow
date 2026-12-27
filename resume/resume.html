@@ -6,39 +6,47 @@
 <style>
 /* calt is off so resume parsers read phone numbers and dates in full. */
 @page { size: Letter; margin: 0; }
+:root { --forest: #2D5A3D; --deep: #234731; --tint: #EEF3EC; --on-dark: #C5D6C1; --paper: #FFFDF7; --ink: #1F1D1A; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { background: #FFFDF7; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { background: #FFFDF7; color: #1F1D1A; font: 400 8.5pt/1.45 Inter, sans-serif; padding: 0.3in 0.42in 0.25in; font-feature-settings: "calt" 0; }
-h1 { font: 600 18pt/1.1 Fraunces, serif; letter-spacing: -0.02em; color: #2D5A3D; }
-.sub { font-size: 8.2pt; font-weight: 600; letter-spacing: 0.1em; color: #2D5A3D; line-height: 1.45; margin-top: 2.4px; }
-.contact { font-size: 8pt; color: #736E67; margin-top: 12px; line-height: 1.5; }
-a { color: inherit; text-decoration: underline; }
-.summary { margin-top: 6.8px; }
-h2 { font: 600 11.5pt/1.2 Fraunces, serif; margin-top: 10.9px; padding-bottom: 2.5pt; border-bottom: 1px solid #E6E2D8; break-after: avoid; }
-h2 + ul { margin-top: 3.4px; }
-.role { margin-top: 8.8px; }
-.role + .role { margin-top: 9.4px; }
-h3 { font-size: 9.2pt; font-weight: 600; line-height: 1.3; margin-bottom: 1.4px; break-after: avoid; }
-h3 i { font-style: normal; font-weight: 400; color: #736E67; }
-h3 span { font-weight: 500; color: #4F46E5; }
-.meta { font-size: 8pt; color: #736E67; line-height: 1.45; break-after: avoid; }
-.scope { margin: 3.6px 0 2.4px; padding: 3.6pt 6.6pt; border-radius: 6px; background: linear-gradient(120deg, #FEF3F5 0%, #FFF6E8 22%, #FFFBE0 42%, #EFFDF0 62%, #F1F8FA 80%, #F7F4FA 100%); break-inside: avoid; break-after: avoid; }
-.scope b { font-size: 7.2pt; font-weight: 700; letter-spacing: 0.08em; margin-right: 2px; }
+html { background: var(--paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { background: var(--paper); color: var(--ink); font: 400 8.5pt/1.42 "Instrument Sans", sans-serif; font-feature-settings: "calt" 0; }
+main { padding: 0 0.42in; }
+h1, h2 { font-family: Fraunces, serif; font-weight: 400; letter-spacing: -0.015em; }
+header { position: relative; height: 126px; padding: 17px 0.42in 0; overflow: hidden; background: var(--deep); color: var(--on-dark); }
+header svg, .strip svg { position: absolute; inset: 0; }
+header > :not(svg) { position: relative; }
+h1 { font-size: 29pt; line-height: 1; color: #FFF; }
+.sub { font-size: 8.2pt; font-weight: 600; color: #FFF; line-height: 1.4; margin-top: 7px; }
+.contact { font-size: 8pt; margin-top: 7px; line-height: 1.5; }
+a { color: inherit; text-decoration: underline; text-underline-offset: 1.5px; }
+.summary { margin-top: 12px; color: var(--deep); }
+h2 { font-size: 15pt; line-height: 1.1; color: var(--forest); margin-top: 12px; padding-bottom: 3.5pt; border-bottom: 1px solid var(--forest); break-after: avoid; }
+h2 + ul { margin-top: 5px; }
+.role { margin-top: 8px; }
+h3 { font-size: 9.6pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; color: var(--deep); break-after: avoid; }
+h3 i { font-style: normal; font-weight: 400; color: var(--forest); }
+h3 span { font-weight: 500; color: var(--forest); }
+.meta { font-size: 8pt; color: #5F6B60; line-height: 1.4; break-after: avoid; }
+.scope { margin: 4px 0 4px; padding: 4pt 7pt; border-radius: 8px; background: var(--tint); color: var(--deep); break-inside: avoid; break-after: avoid; }
+.scope b { font-size: 7.2pt; font-weight: 600; letter-spacing: 0.08em; margin-right: 2px; }
 ul { list-style: none; }
-li { line-height: 1.43; padding-left: 11px; margin-bottom: 1.93px; break-inside: avoid; }
-li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 6px 0 -10px; vertical-align: 1px; border-radius: 50%; background: #2D5A3D; }
-li b { font-weight: 700; }
-.role.newpage { break-before: page; margin-top: 0; padding-top: 30px; }
+li { padding-left: 11px; margin-bottom: 2px; break-inside: avoid; }
+li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 6px 0 -10px; vertical-align: 1px; border-radius: 50%; background: var(--forest); }
+li b { font-weight: 600; color: var(--deep); }
+.strip { position: relative; height: 20px; margin: 0 -0.42in 22px; overflow: hidden; background: var(--deep); break-before: page; }
+.strip + .role { margin-top: 0; }
 .nb { white-space: nowrap; }
 h3 .nb { font: inherit; color: inherit; }
 </style>
 </head>
 <body>
 <header>
+<!--PICTURE-->
 <h1>Tyler Lindow</h1>
 <p class="sub">ENGINEERING MANAGER | FORWARD DEPLOYED ENGINEERING</p>
 <p class="contact">San Diego, CA &nbsp;|&nbsp; Relocating: San Francisco, Seattle, New York, Los Angeles<br><!--PHONE--><a href="mailto:tyler@lindowlabs.dev">tyler@lindowlabs.dev</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/tlindow">linkedin.com/in/tlindow</a> &nbsp;|&nbsp; <a href="https://github.com/tlindow">github.com/tlindow</a></p>
 </header>
+<main>
 <p class="summary">Engineering manager who grew an Affirm engineering team from 1 to 9, hired four engineers, ran monthly career-growth reviews with two engineers promoted, and led the team that raised Merchant Portal availability from ~99.7% to 99.9% in Q4 2025. 6+ years working directly with merchants, partners and their developers: started as the technical liaison for 300+ merchants integrating Affirm checkout, cut outage detection from ~1 hour to under 5 minutes and unblocked the QuickBooks Payments launch. Now founder and sole engineer of Tinker, a developer tool for onboarding enterprise engineering teams onto their own codebase, built on the Claude Agent SDK.</p>
 <h2>Professional Experience</h2>
 <section class="role">
@@ -64,7 +72,8 @@ h3 .nb { font: inherit; color: inherit; }
 <li><b>Merchant domain architecture review:</b> Led a Q3 2025 review across Partner APIs, Merchant Risk and Merchant Data Platform, aligning directors and principal/staff engineers on data ownership. Accountable for including every team and delivering the reviewed document on time. The leadership readout led Affirm to consolidate Merchant Risk and Merchant Advocacy under one EM, move developer-support engineers into SRE, and add PM investment in direct merchant problems.</li>
 </ul>
 </section>
-<section class="role newpage">
+<div class="strip"><!--STRIP--></div>
+<section class="role">
 <h3>Developer Support Engineering Manager, Partner Engineering <i>|</i> <span>Affirm</span></h3>
 <p class="meta">San Diego, CA (Remote) &nbsp;|&nbsp; Jul 2021 - Mar 2025</p>
 <p class="scope"><b>SCOPE:</b> Grew the team from 1 to 9 engineers (all SWEs by early 2025), building and running tooling for Affirm's merchant and partner integrations: per-merchant observability and alerting, Snowflake availability reporting for the Amazon partnership, and partner REST API and webhook support.</p>
@@ -102,5 +111,6 @@ h3 .nb { font: inherit; color: inherit; }
 <li><b>Leadership &amp; Management:</b> Performance management &amp; promotions, org design / domain boundaries, mentorship, incident management, production readiness (observability, alerting, on-call)</li>
 <li><b>Integrations:</b> Partner Engineering, merchant and partner integrations (Shopify, Magento, WooCommerce, SFCC, REST APIs, webhooks), technical account support, incident communications, ETL and data pipelines</li>
 </ul>
+</main>
 </body>
 </html>

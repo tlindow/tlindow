@@ -2,6 +2,8 @@
 
 [Tyler_Lindow_Resume.pdf](./Tyler_Lindow_Resume.pdf) is built from [resume.html](./resume.html).
 
+The header picture is drawn by [picture.js](./picture.js).
+
 Edit the HTML, then rebuild it with Node and Playwright:
 
 ```bash
