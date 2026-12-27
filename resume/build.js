@@ -29,7 +29,6 @@ async function fontCss() {
   const html = fs.readFileSync(path.join(__dirname, 'resume.html'), 'utf8')
     .replace('<!--PHONE-->', () => (phone ? `${phone} &nbsp;|&nbsp; ` : ''))
     .replace('<!--PICTURE-->', () => picture.header(126))
-    .replace('<!--STRIP-->', () => picture.strip(20))
     .replace('<style>', await fontCss().then(css => () => `<style>\n${css}`));
   const browser = await chromium.launch();
   const page = await browser.newPage();
