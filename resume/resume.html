@@ -6,7 +6,7 @@
 <style>
 /* calt is off so resume parsers read phone numbers and dates in full. */
 @page { size: Letter; margin: 0; }
-:root { --forest: #2D5A3D; --deep: #234731; --tint: #EEF3EC; --paper: #FFFDF7; --ink: #1F1D1A; }
+:root { --paper: #FFFDF7; --ink: #1F1D1A; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { background: var(--paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 body { background: var(--paper); color: var(--ink); font: 400 8.5pt/1.42 "Instrument Sans", sans-serif; font-feature-settings: "calt" 0; }
@@ -17,22 +17,20 @@ h1 { font-size: 29pt; line-height: 1; color: var(--ink); }
 .sub { font-size: 8.2pt; font-weight: 600; color: var(--ink); line-height: 1.4; margin-top: 7px; }
 .contact { font-size: 8pt; margin-top: 7px; line-height: 1.5; }
 a { color: inherit; text-decoration: underline; text-underline-offset: 1.5px; }
-.summary { margin-top: 12px; color: var(--deep); }
-h2 { font-size: 15pt; line-height: 1.1; color: var(--forest); margin-top: 12px; padding-bottom: 3.5pt; border-bottom: 1px solid var(--forest); break-after: avoid; }
+.summary { margin-top: 12px; color: var(--ink); }
+h2 { font-size: 15pt; line-height: 1.1; color: var(--ink); margin-top: 12px; padding-bottom: 3.5pt; border-bottom: 1px solid var(--ink); break-after: avoid; }
 h2 + ul { margin-top: 5px; }
 .role { margin-top: 8px; }
-h3 { font-size: 9.6pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; color: var(--deep); break-after: avoid; }
-h3 i { font-style: normal; font-weight: 400; color: var(--forest); }
-h3 span { font-weight: 500; color: var(--forest); }
-.meta { font-size: 8pt; color: #5F6B60; line-height: 1.4; break-after: avoid; }
-.scope { margin: 4px 0 4px; padding: 4pt 7pt; border-radius: 8px; background: var(--tint); color: var(--deep); break-inside: avoid; break-after: avoid; }
-.scope b { font-size: 7.2pt; font-weight: 600; letter-spacing: 0.08em; margin-right: 2px; }
+h3 { font-size: 9.6pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; color: var(--ink); break-after: avoid; }
+h3 i { font-style: normal; font-weight: 400; color: var(--ink); }
+h3 span { font-weight: 500; color: var(--ink); }
+.meta { font-size: 8pt; color: #555; line-height: 1.4; break-after: avoid; }
+.scope { margin: 3px 0; font-weight: 600; break-inside: avoid; break-after: avoid; }
 ul { list-style: none; }
 li { padding-left: 11px; margin-bottom: 2px; break-inside: avoid; }
-li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 6px 0 -10px; vertical-align: 1px; border-radius: 50%; background: var(--forest); }
-li b { font-weight: 600; color: var(--deep); }
-.strip { height: 20px; margin: 0 -0.42in 22px; background: var(--deep); break-before: page; }
-.strip + .role { margin-top: 0; }
+li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 6px 0 -10px; vertical-align: 1px; border-radius: 50%; background: var(--ink); }
+li b { font-weight: 600; color: var(--ink); }
+.page { break-before: page; padding-top: 0.42in; margin-top: 0; }
 .nb { white-space: nowrap; }
 h3 .nb { font: inherit; color: inherit; }
 </style>
@@ -68,8 +66,7 @@ h3 .nb { font: inherit; color: inherit; }
 <li><b>Incident communications:</b> Raised enterprise merchant emails sent within the 15-minute SLA from near zero to ~70% with a web tool showing responders whom to email and when, plus Rootly automations in Slack. Owned Partner Engineering on-call for more than a year across my team and ~10 Technical Account Management engineers.</li>
 </ul>
 </section>
-<div class="strip"></div>
-<section class="role">
+<section class="role page">
 <h3>Developer Support Engineering Manager, Partner Engineering <i>|</i> <span>Affirm</span></h3>
 <p class="meta">San Diego, CA (Remote) &nbsp;|&nbsp; Jul 2021 - Mar 2025</p>
 <p class="scope"><b>SCOPE:</b> Grew the team from 1 to 9 engineers (all SWEs by early 2025), building and running tooling for Affirm's merchant and partner integrations: per-merchant observability and alerting, Snowflake availability reporting for the Amazon partnership, and partner REST API and webhook support.</p>
