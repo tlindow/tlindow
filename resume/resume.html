@@ -26,7 +26,9 @@ h2 + ul { margin-top: 5px; }
 h3 { font-size: 10.2pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; color: var(--ink); break-after: avoid; }
 h3 i { font-style: normal; font-weight: 400; color: var(--ink); }
 h3 span { font-weight: 500; color: var(--ink); }
-.meta { width: fit-content; font-size: 8.5pt; color: var(--muted); line-height: 1.4; padding-bottom: 3pt; border-bottom: 0.75pt solid #AAA; break-after: avoid; }
+/* The line under the dates is as long as the job title above it. */
+.head { width: fit-content; break-after: avoid; }
+.meta { width: 0; min-width: 100%; white-space: nowrap; font-size: 8.5pt; color: var(--muted); line-height: 1.4; padding-bottom: 3pt; border-bottom: 0.75pt solid #AAA; break-after: avoid; }
 .scope { margin: 4px 0 3px; break-inside: avoid; break-after: avoid; }
 .scope b { font-size: 7.6pt; font-weight: 600; letter-spacing: 0.08em; margin-right: 2px; }
 ul { list-style: none; margin-left: 12px; }
@@ -48,8 +50,10 @@ h3 .nb { font: inherit; color: inherit; }
 <p class="summary">Engineering manager with 6+ years on customer integrations at Affirm, where I grew a team from 1 to 9 engineers by hiring 4 and integrating 5 through reorgs, and ran monthly career-growth reviews across the team, which had two promotions. Raised roadmap time from ~10-20% to 50%+, in part by coaching support to resolve questions without my engineers, cut outage detection for key merchants from ~1 hour to under 5 minutes, and led the team that cleared the bug blocking the QuickBooks Payments launch. Now founder and sole engineer of Tinker, an AI tool that helps engineers understand a codebase, built on the Claude Agent SDK.</p>
 <h2>Professional Experience</h2>
 <section class="role">
+<div class="head">
 <h3>Founder, Tinker <i>|</i> <span>Lindow Labs</span></h3>
 <p class="meta">San Diego, CA &nbsp;|&nbsp; Mar 2026 - Present &nbsp;|&nbsp; <a href="https://lindowlabs.dev/">lindowlabs.dev</a></p>
+</div>
 <p class="scope"><b>SCOPE:</b> Founder and sole engineer of Tinker, an AI tool in beta that helps engineers understand a codebase before they change it. It asks questions about real code, checks the answers and can draft a pull request from them. Responsible for product, design, engineering and operations across web, Mac and iOS (TestFlight beta). Used so far on my own repositories.</p>
 <ul>
 <li><b>Evaluation:</b> Tested my own model for tracking what a learner understands on 2,303 cases from a public education dataset. It scored 55.8% and simple logistic regression scored 70.7%, so I dropped mine. In 102 paired sessions with AI-simulated learners, switching to another company's model after the learner got unstuck reached the next concept ~0.8 turns sooner (95% CI <span class="nb">0.5 to 1.1</span>), so I built the switch into Tinker.</li>
@@ -58,8 +62,10 @@ h3 .nb { font: inherit; color: inherit; }
 </ul>
 </section>
 <section class="role">
+<div class="head">
 <h3>Software Engineering Manager, Merchant Engineering <i>|</i> <span>Affirm</span></h3>
 <p class="meta">San Diego, CA (Remote) &nbsp;|&nbsp; Mar 2025 - Feb 2026 (role eliminated)</p>
+</div>
 <p class="scope"><b>SCOPE:</b> Merchant Advocacy Engineering (formerly developer support), a product engineering team with Design and Content: 9 software engineers at peak (2 Staff, 2 SWE II, 4 SWE I, 1 contractor on affirm.com's B2B pages), reporting to a Director. Owned Merchant Portal (React, TypeScript), the merchant-facing API-key and transaction-view surface for merchants on ecommerce platforms or direct API, with ~5K merchant sign-ups monthly.</p>
 <ul>
 <li><b>Shift to building:</b> Raised roadmap engineering time (vs. support work) from ~10-20% to 50%+ by coaching Tier-2 support to answer questions in Snowflake and work directly with ecommerce platform teams, and by moving from sprints to Kanban. The freed capacity funded the SLA reporting handoff to SRE and the QuickBooks Payments partnership.</li>
@@ -70,8 +76,10 @@ h3 .nb { font: inherit; color: inherit; }
 </ul>
 </section>
 <section class="role page">
+<div class="head">
 <h3>Developer Support Engineering Manager, Partner Engineering <i>|</i> <span>Affirm</span></h3>
 <p class="meta">San Diego, CA (Remote) &nbsp;|&nbsp; Jul 2021 - Mar 2025</p>
+</div>
 <p class="scope"><b>SCOPE:</b> Grew the team from 1 to 9 engineers (all SWEs by early 2025), building and running tooling for Affirm's merchant and partner integrations: per-merchant observability and alerting, Snowflake availability reporting for the Amazon partnership, and partner REST API and webhook support.</p>
 <ul>
 <li><b>Team building:</b> Hired 4 engineers (2 developer support engineers and 2 SWEs, one in Poland) through interview rubrics and hiring decisions I owned, and integrated 5 engineers through reorgs: two in Poland who first worked dotted-line to me, one moving from merchant operations into engineering, and a staff engineer and a contractor from my director's team.</li>
@@ -82,8 +90,10 @@ h3 .nb { font: inherit; color: inherit; }
 </ul>
 </section>
 <section class="role">
+<div class="head">
 <h3>Developer Support Engineer, Partner Engineering <i>|</i> <span>Affirm</span></h3>
 <p class="meta">San Francisco, CA (Hybrid) &nbsp;|&nbsp; Sep 2019 - Jul 2021</p>
+</div>
 <p class="scope"><b>SCOPE:</b> Served as the technical liaison for 300+ SMB merchants integrating Affirm checkout across Shopify, Magento, WooCommerce and Salesforce Commerce Cloud, turning integration defects into platform fixes.</p>
 <ul>
 <li><b>Customer integration support and feedback loop:</b> Team ticket load cut 10-20% at first and ~50% by the time I left. Built Snowflake ETL pipelines to cluster integration defects, turned developer feedback into platform fixes, and routed integration tickets to the ecommerce plugin team.</li>
