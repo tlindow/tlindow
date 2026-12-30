@@ -19,7 +19,7 @@ h1 { font-size: 30pt; line-height: 1; color: var(--ink); }
 .sub { margin-top: 7px; }
 .contact { font-size: 8.5pt; margin-top: 1px; line-height: 1.4; }
 a { color: inherit; text-decoration: underline; text-underline-offset: 1.5px; }
-.summary { margin: 12px 0 0 12px; }
+.summary { margin: 4px 0 0 12px; }
 h2 { font-size: 16pt; line-height: 1.1; color: var(--ink); margin-top: 12px; padding-bottom: 3.5pt; border-bottom: 1px solid var(--ink); break-after: avoid; }
 h2 + ul { margin-top: 5px; }
 .role { margin-top: 8px; }
@@ -33,6 +33,7 @@ ul { list-style: none; margin-left: 12px; }
 li { color: var(--muted); text-wrap: pretty; padding-left: 11px; margin-bottom: 2px; break-inside: avoid; }
 li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 7px 0 -11px; vertical-align: 1px; border-radius: 50%; background: var(--ink); }
 li b { color: var(--ink); font-weight: 500; }
+li i, li i + span { color: var(--ink); font-style: normal; }
 .page { break-before: page; margin-top: 0; }
 .nb { white-space: nowrap; }
 h3 .nb { font: inherit; color: inherit; }
@@ -77,7 +78,7 @@ h3 .nb { font: inherit; color: inherit; }
 <li><b>Team building:</b> Hired 4 engineers (2 developer support engineers and 2 SWEs, one in Poland) through interview rubrics and hiring decisions I owned, and integrated 5 engineers through reorgs: two in Poland who first worked dotted-line to me, one moving from merchant operations into engineering, and a staff engineer and a contractor from my director's team.</li>
 <li><b>People development:</b> 2 promotions, including a junior engineer to intermediate in ~1 year who then moved into product engineering. Team engagement 9/10 (Affirm averaged 7.8-8.3); ran monthly career-growth reviews across the 9-engineer team.</li>
 <li><b>Amazon availability reporting:</b> Led my team in building the Snowflake availability report that met Amazon's partnership requirements for Affirm's flagship partner (21% of GMV in FY2024). It became the baseline for the VP of Engineering's spring 2025 reliability sprint, and I supported Amazon from before its August 2021 launch.</li>
-<li><b>Merchant observability:</b> Cut outage detection at higher-transaction merchants from ~1 hour on average to under 5 minutes by leading per-merchant dashboards and alerting across ~20+ key accounts.</li>
+<li><b>Merchant observability:</b> Cut outage detection at higher-transaction merchants from ~1 hour on average to under 5 minutes by leading per-merchant dashboards and alerting across 20+ key accounts.</li>
 <li><b>Merchant Portal SLA reports:</b> Cut monthly report turnaround from ~2 weeks to ~1 week by leading an SLA reporting feature in Merchant Portal (released late 2024 to early 2025) that let Technical Account Managers share SLA reports directly with merchants. As tech lead, wrote the tech spec the whole team built from, since it had no Staff engineers yet.</li>
 </ul>
 </section>
@@ -91,21 +92,22 @@ h3 .nb { font: inherit; color: inherit; }
 </section>
 <h2>Earlier Experience</h2>
 <ul>
-<li><b>Lead Software Engineering Immersive Resident</b> | Galvanize / Hack Reactor (2019): onboarding and code review for ~20 students.</li>
-<li><b>Experience Development Specialist &amp; Prototyping Studio Coordinator</b> | The Tech Interactive (2017 - 2019): 400+ workshop visitors.</li>
-<li><b>Design Code Build Instructor</b> | Computer History Museum (2017 - 2018): workshops for 1,000+ students and volunteers.</li>
+<li><b>Lead Software Engineering Immersive Resident</b> <i>|</i> <span>Galvanize / Hack Reactor</span> (2019): onboarding and code review for ~20 students.</li>
+<li><b>Experience Development Specialist &amp; Prototyping Studio Coordinator</b> <i>|</i> <span>The Tech Interactive</span> (2017 - 2019): 400+ workshop visitors.</li>
+<li><b>Design Code Build Instructor</b> <i>|</i> <span>Computer History Museum</span> (2017 - 2018): workshops for 1,000+ students and volunteers.</li>
 </ul>
 <h2>Education</h2>
 <ul>
-<li><b>Northwestern University</b> | Learning Sciences graduate coursework (Evanston, IL)</li>
-<li><b>University of California, San Diego</b> | B.S. NanoEngineering, Cum Laude (La Jolla, CA)</li>
-<li><b>Software engineering</b> | Hack Reactor Advanced Software Engineering Immersive; Deep Atlas Applied AI &amp; ML residency (Nov 2025)</li>
+<li><b>Northwestern University</b> <i>|</i> Learning Sciences graduate coursework (Evanston, IL)</li>
+<li><b>University of California, San Diego</b> <i>|</i> B.S. NanoEngineering, Cum Laude (La Jolla, CA)</li>
+<li><b>Hack Reactor</b> <i>|</i> Advanced Software Engineering Immersive</li>
+<li><b>Deep Atlas</b> <i>|</i> Applied AI &amp; ML residency (Nov 2025)</li>
 </ul>
 <h2>Skills &amp; Toolkits</h2>
 <ul>
-<li><b>Technical Toolkit:</b> TypeScript, Claude Agent SDK, LLM model testing, Prisma, Python, JavaScript, React, Next.js, Node.js, Snowflake, SQL, Postgres, ETL Pipelines, REST APIs, Webhooks, CI/CD (GitHub Actions), Git/GitHub, observability (Chronosphere), Rootly</li>
+<li><b>Technical Toolkit:</b> TypeScript, Claude Agent SDK, LLM model testing, Prisma, Python, JavaScript, React, Next.js, Node.js, Snowflake, SQL, Postgres, ETL pipelines, REST APIs, webhooks, CI/CD (GitHub Actions), Git/GitHub, observability (Chronosphere), Rootly</li>
 <li><b>Leadership &amp; Management:</b> Performance management &amp; promotions, org design / domain boundaries, mentorship, incident management, production readiness (observability, alerting, on-call)</li>
-<li><b>Integrations:</b> Partner Engineering, merchant and partner integrations (Shopify, Magento, WooCommerce, SFCC, REST APIs, webhooks), technical account support, incident communications, ETL and data pipelines</li>
+<li><b>Integrations:</b> Partner engineering, merchant and partner integrations (Shopify, Magento, WooCommerce, Salesforce Commerce Cloud, REST APIs, webhooks), technical account support, incident communications, ETL and data pipelines</li>
 </ul>
 </main>
 </body>
