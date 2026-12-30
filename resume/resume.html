@@ -23,9 +23,9 @@ a { color: inherit; text-decoration: underline; text-underline-offset: 1.5px; }
 h2 { font-size: 16pt; line-height: 1.1; color: var(--ink); margin-top: 12px; padding-bottom: 3.5pt; border-bottom: 1px solid var(--ink); break-after: avoid; }
 h2 + ul { margin-top: 5px; }
 .role { margin-top: 8px; }
-h3 { font-size: 10.2pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; color: var(--deep); break-after: avoid; }
-h3 i { font-style: normal; font-weight: 400; color: var(--forest); }
-h3 span { font-weight: 500; color: var(--forest); }
+h3 { font-size: 10.2pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; color: var(--ink); break-after: avoid; }
+h3 i { font-style: normal; font-weight: 400; color: var(--ink); }
+h3 span { font-weight: 500; color: var(--ink); }
 .meta { font-size: 8.5pt; color: var(--muted); line-height: 1.4; break-after: avoid; }
 .scope { margin: 4px 0 4px; padding: 4pt 7pt; border-radius: 3px; background: #EEF3EC; break-inside: avoid; break-after: avoid; }
 .scope b { font-size: 7.6pt; font-weight: 600; letter-spacing: 0.08em; margin-right: 2px; }
@@ -52,7 +52,7 @@ h3 .nb { font: inherit; color: inherit; }
 <p class="meta">San Diego, CA &nbsp;|&nbsp; Mar 2026 - Present &nbsp;|&nbsp; <a href="https://lindowlabs.dev/">lindowlabs.dev</a></p>
 <p class="scope"><b>SCOPE:</b> Founder and sole engineer of Tinker, an AI tool in beta that helps engineers understand a codebase before they change it. It asks questions about real code, checks the answers and can draft a pull request from them. Responsible for product, design, engineering and operations across web, Mac and iOS (TestFlight beta). Used so far on my own repositories.</p>
 <ul>
-<li><b>Evaluation:</b> Tested my own model for tracking what a learner understands on 2,303 cases from a public education dataset. It scored 55.8% and simple logistic regression scored 70.7%, so I dropped mine. In 102 paired sessions with AI-simulated learners, switching to another company's model after the learner got unstuck reached the next concept ~0.8 turns sooner (95% CI 0.5 to 1.1), so I built the switch into Tinker.</li>
+<li><b>Evaluation:</b> Tested my own model for tracking what a learner understands on 2,303 cases from a public education dataset. It scored 55.8% and simple logistic regression scored 70.7%, so I dropped mine. In 102 paired sessions with AI-simulated learners, switching to another company's model after the learner got unstuck reached the next concept ~0.8 turns sooner (95% CI <span class="nb">0.5 to 1.1</span>), so I built the switch into Tinker.</li>
 <li><b>Production ownership:</b> Moved Tinker's production database from Neon to PlanetScale after preview-branch charges pushed the bill above $500 a month at its peak. The first two attempts stopped before copying data. The third copied and verified all 58 tables in 14 seconds.</li>
 <li><b>Customer discovery:</b> Held 87 in-person founder conversations and sold Tinker's first version, an AI pitch-writing tool, in person (Mar to Jul 2026). It reached 28 users and 6 paying customers, but most didn't return after paying, so I moved to developer tools.</li>
 </ul>
