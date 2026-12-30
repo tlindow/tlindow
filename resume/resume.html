@@ -5,59 +5,57 @@
 <title>Tyler Lindow - Resume</title>
 <style>
 /* calt is off so resume parsers read phone numbers and dates in full. */
-@page { size: Letter; margin: 0; }
-:root { --forest: #2D5A3D; --deep: #234731; --tint: #EEF3EC; --on-dark: #C5D6C1; --paper: #FFFDF7; --ink: #1F1D1A; }
+/* Margins stay inside what office printers can reach. */
+@page { size: Letter; margin: 0.5in; background: #FFFDF7; }
+@page { @bottom-right { content: "Tyler Lindow | Page " counter(page); font: 400 8pt "Instrument Sans", sans-serif; color: #444; } }
+@page :first { @bottom-right { content: none; } }
+:root { --ink: #000; --muted: #444; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { background: var(--paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { background: var(--paper); color: var(--ink); font: 400 8.5pt/1.42 "Instrument Sans", sans-serif; font-feature-settings: "calt" 0; }
-main { padding: 0 0.42in; }
+html { background: #FFFDF7; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { color: var(--ink); font: 400 9pt/1.42 "Instrument Sans", sans-serif; font-feature-settings: "calt" 0; }
 h1, h2 { font-family: Fraunces, serif; font-weight: 400; letter-spacing: -0.015em; }
-header { position: relative; height: 126px; padding: 17px 0.42in 0; overflow: hidden; background: var(--deep); color: var(--on-dark); }
-header svg { position: absolute; inset: 0; }
-header > :not(svg) { position: relative; }
-h1 { font-size: 29pt; line-height: 1; color: #FFF; }
-.sub { font-size: 8.2pt; font-weight: 600; color: #FFF; line-height: 1.4; margin-top: 7px; }
-.contact { font-size: 8pt; margin-top: 7px; line-height: 1.5; }
+header { color: var(--muted); }
+h1 { font-size: 30pt; line-height: 1; color: var(--ink); }
+.sub { margin-top: 7px; }
+.contact { font-size: 8.5pt; margin-top: 1px; line-height: 1.4; }
 a { color: inherit; text-decoration: underline; text-underline-offset: 1.5px; }
-.summary { margin-top: 12px; color: var(--deep); }
-h2 { font-size: 15pt; line-height: 1.1; color: var(--forest); margin-top: 12px; padding-bottom: 3.5pt; border-bottom: 1px solid var(--forest); break-after: avoid; }
+.summary { color: var(--muted); margin: 4px 0 0 12px; }
+h2 { font-size: 16pt; line-height: 1.1; color: var(--ink); margin-top: 12px; padding-bottom: 3.5pt; border-bottom: 1px solid var(--ink); break-after: avoid; }
 h2 + ul { margin-top: 5px; }
 .role { margin-top: 8px; }
-h3 { font-size: 9.6pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; color: var(--deep); break-after: avoid; }
-h3 i { font-style: normal; font-weight: 400; color: var(--forest); }
-h3 span { font-weight: 500; color: var(--forest); }
-.meta { font-size: 8pt; color: #5F6B60; line-height: 1.4; break-after: avoid; }
-.scope { margin: 4px 0 4px; padding: 4pt 7pt; border-radius: 8px; background: var(--tint); color: var(--deep); break-inside: avoid; break-after: avoid; }
-.scope b { font-size: 7.2pt; font-weight: 600; letter-spacing: 0.08em; margin-right: 2px; }
-ul { list-style: none; }
-li { padding-left: 11px; margin-bottom: 2px; break-inside: avoid; }
-li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 6px 0 -10px; vertical-align: 1px; border-radius: 50%; background: var(--forest); }
-li b { font-weight: 600; color: var(--deep); }
-.strip { height: 20px; margin: 0 -0.42in 22px; background: var(--deep); break-before: page; }
-.strip + .role { margin-top: 0; }
+h3, .sub { font-size: 10.2pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; color: var(--ink); break-after: avoid; }
+h3 i { font-style: normal; font-weight: 400; color: var(--ink); }
+h3 span { font-weight: 500; color: var(--ink); }
+.meta { font-size: 8.5pt; color: var(--muted); line-height: 1.4; break-after: avoid; }
+.scope { color: var(--muted); margin: 4px 0 3px 12px; break-inside: avoid; break-after: avoid; }
+.summary b, .scope b { color: var(--ink); font-size: 7.6pt; font-weight: 600; letter-spacing: 0.08em; margin-right: 2px; }
+ul { list-style: none; margin-left: 12px; }
+li { color: var(--muted); text-wrap: pretty; padding-left: 11px; margin-bottom: 2px; break-inside: avoid; }
+li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 7px 0 -11px; vertical-align: 1px; border-radius: 50%; background: var(--ink); }
+li b { color: var(--ink); font-weight: 500; }
+li i, li i + span { color: var(--ink); font-style: normal; }
+.page { break-before: page; margin-top: 0; }
 .nb { white-space: nowrap; }
 h3 .nb { font: inherit; color: inherit; }
 </style>
 </head>
 <body>
 <header>
-<!--PICTURE-->
 <h1>Tyler Lindow</h1>
-<p class="sub">ENGINEERING MANAGER | FORWARD DEPLOYED ENGINEERING</p>
-<p class="contact">San Diego, CA &nbsp;|&nbsp; Open to San Francisco and New York<br><!--PHONE--><a href="mailto:tyler@lindowlabs.dev">tyler@lindowlabs.dev</a> &nbsp;|&nbsp; <a href="https://linkedin.com/in/tlindow">linkedin.com/in/tlindow</a> &nbsp;|&nbsp; <a href="https://github.com/tlindow">github.com/tlindow</a></p>
+<p class="sub">Engineering Management, Forward Deployed Engineering</p>
+<p class="contact">San Diego, CA &nbsp;|&nbsp; Relocating to San Francisco &nbsp;|&nbsp; <!--PHONE--><a href="mailto:tyler@lindowlabs.dev">tyler@lindowlabs.dev</a></p>
 </header>
 <main>
-<p class="summary">Engineering manager with 6+ years on customer integrations at Affirm, where I grew a team from 1 to 9 engineers by hiring 4 and integrating 5 through reorgs, and ran monthly career-growth reviews across the team, which had two promotions. Raised roadmap time from ~10-20% to 50%+, in part by coaching support to resolve questions without my engineers, cut outage detection for key merchants from ~1 hour to under 5 minutes, and led the team that cleared the bug blocking the QuickBooks Payments launch. Now founder and sole engineer of Tinker, a developer tool for understanding a customer's codebase, built on the Claude Agent SDK.</p>
+<p class="summary"><b>SUMMARY:</b> Engineering manager with 6+ years on customer integrations at Affirm, where I grew a team from 1 to 9 engineers by hiring 4 and integrating 5 through reorgs, and ran monthly career-growth reviews across the team, which had two promotions. Raised roadmap time from ~10-20% to 50%+, in part by coaching support to resolve questions without my engineers, cut outage detection for key merchants from ~1 hour to under 5 minutes, and led the team that cleared the bug blocking the QuickBooks Payments launch. Now founder and sole engineer of Tinker, an AI tool that helps engineers understand a codebase, built on the Claude Agent SDK.</p>
 <h2>Professional Experience</h2>
 <section class="role">
 <h3>Founder, Tinker <i>|</i> <span>Lindow Labs</span></h3>
 <p class="meta">San Diego, CA &nbsp;|&nbsp; Mar 2026 - Present &nbsp;|&nbsp; <a href="https://lindowlabs.dev/">lindowlabs.dev</a></p>
-<p class="scope"><b>SCOPE:</b> Founder and sole engineer of Tinker, a developer tool built to help engineers understand a customer's codebase before they change it. Tinker turns open GitHub issues into questions, engineers answer in their own words, and the answers are recorded as commits on a pull request that closes the issue. Responsible for product, design and engineering across web, Mac, iOS (TestFlight beta) and an MCP server.</p>
+<p class="scope"><b>SCOPE:</b> Founder and sole engineer of Tinker, an AI tool in beta that helps engineers understand a codebase before they change it. It asks questions about real code, checks the answers and can draft a pull request from them. Responsible for product, design, engineering and operations across web, Mac and iOS (TestFlight beta). Used so far on my own repositories.</p>
 <ul>
-<li><b>Agent engineering:</b> Building a coding agent on the Claude Agent SDK (Dec 2026) that drafts a pull request on the connected repo and adds commits as engineers answer questions. Code generation and test runs are isolated in separate sandboxes, and failing changes are blocked from being pushed.</li>
-<li><b>Evaluation:</b> Tested a concept-tracking model on 2,303 cases from a public education dataset; it scored 55.8%, below a 56.8% baseline, so I kept it out of grading answers. In 102 paired sessions with AI-simulated engineers, switching to another company's model once the engineer got unstuck reached the next concept ~0.8 turns sooner (statistically significant), so models from Anthropic, OpenAI and xAI stay interchangeable.</li>
-<li><b>Running AI for customers:</b> Built and ran Tinker's first version, an AI pitch-writing tool, for 28 users and 6 paying customers after 87 in-person founder conversations (Mar to Jul 2026), then moved to developer tools.</li>
-<li><b>Safe testing under load:</b> Building load-test sandboxes that pair a team's app with its own Postgres and stand-ins for services such as Stripe, so engineers can learn how it behaves under traffic without touching production (in development, Dec 2026).</li>
+<li><b>Evaluation:</b> Tested my own model for tracking what a learner understands on 2,303 cases from a public education dataset. It scored 55.8% and simple logistic regression scored 70.7%, so I dropped mine. In 102 paired sessions with AI-simulated learners, switching to another company's model after the learner got unstuck reached the next concept ~0.8 turns sooner (95% CI <span class="nb">0.5 to 1.1</span>), so I built the switch into Tinker.</li>
+<li><b>Production ownership:</b> Moved Tinker's production database from Neon to PlanetScale after preview-branch charges pushed the bill above $500 a month at its peak. The first two attempts stopped before copying data. The third copied and verified all 58 tables in 14 seconds.</li>
+<li><b>Customer discovery:</b> Held 87 in-person founder conversations and sold Tinker's first version, an AI pitch-writing tool, in person (Mar to Jul 2026). It reached 28 users and 6 paying customers, but most didn't return after paying, so I moved to developer tools.</li>
 </ul>
 </section>
 <section class="role">
@@ -72,8 +70,7 @@ h3 .nb { font: inherit; color: inherit; }
 <li><b>Incident communications:</b> Raised enterprise merchant emails sent within the 15-minute SLA from near zero to ~70% with a web tool showing responders whom to email and when, plus Rootly automations in Slack. Owned Partner Engineering on-call for more than a year across my team and ~10 Technical Account Management engineers.</li>
 </ul>
 </section>
-<div class="strip"></div>
-<section class="role">
+<section class="role page">
 <h3>Developer Support Engineering Manager, Partner Engineering <i>|</i> <span>Affirm</span></h3>
 <p class="meta">San Diego, CA (Remote) &nbsp;|&nbsp; Jul 2021 - Mar 2025</p>
 <p class="scope"><b>SCOPE:</b> Grew the team from 1 to 9 engineers (all SWEs by early 2025), building and running tooling for Affirm's merchant and partner integrations: per-merchant observability and alerting, Snowflake availability reporting for the Amazon partnership, and partner REST API and webhook support.</p>
@@ -81,7 +78,7 @@ h3 .nb { font: inherit; color: inherit; }
 <li><b>Team building:</b> Hired 4 engineers (2 developer support engineers and 2 SWEs, one in Poland) through interview rubrics and hiring decisions I owned, and integrated 5 engineers through reorgs: two in Poland who first worked dotted-line to me, one moving from merchant operations into engineering, and a staff engineer and a contractor from my director's team.</li>
 <li><b>People development:</b> 2 promotions, including a junior engineer to intermediate in ~1 year who then moved into product engineering. Team engagement 9/10 (Affirm averaged 7.8-8.3); ran monthly career-growth reviews across the 9-engineer team.</li>
 <li><b>Amazon availability reporting:</b> Led my team in building the Snowflake availability report that met Amazon's partnership requirements for Affirm's flagship partner (21% of GMV in FY2024). It became the baseline for the VP of Engineering's spring 2025 reliability sprint, and I supported Amazon from before its August 2021 launch.</li>
-<li><b>Merchant observability:</b> Cut outage detection at higher-transaction merchants from ~1 hour on average to under 5 minutes by leading per-merchant dashboards and alerting across ~20+ key accounts.</li>
+<li><b>Merchant observability:</b> Cut outage detection at higher-transaction merchants from ~1 hour on average to under 5 minutes by leading per-merchant dashboards and alerting across 20+ key accounts.</li>
 <li><b>Merchant Portal SLA reports:</b> Cut monthly report turnaround from ~2 weeks to ~1 week by leading an SLA reporting feature in Merchant Portal (released late 2024 to early 2025) that let Technical Account Managers share SLA reports directly with merchants. As tech lead, wrote the tech spec the whole team built from, since it had no Staff engineers yet.</li>
 </ul>
 </section>
@@ -95,21 +92,22 @@ h3 .nb { font: inherit; color: inherit; }
 </section>
 <h2>Earlier Experience</h2>
 <ul>
-<li><b>Lead Software Engineering Immersive Resident</b> | Galvanize / Hack Reactor (2019): onboarding and code review for ~20 students.</li>
-<li><b>Experience Development Specialist &amp; Prototyping Studio Coordinator</b> | The Tech Interactive (2017 - 2019): 400+ workshop visitors.</li>
-<li><b>Design Code Build Instructor</b> | Computer History Museum (2017 - 2018): workshops for 1,000+ students and volunteers.</li>
+<li><b>Lead Software Engineering Immersive Resident</b> <i>|</i> <span>Galvanize / Hack Reactor</span> (2019): onboarding and code review for ~20 students.</li>
+<li><b>Experience Development Specialist &amp; Prototyping Studio Coordinator</b> <i>|</i> <span>The Tech Interactive</span> (2017 - 2019): 400+ workshop visitors.</li>
+<li><b>Design Code Build Instructor</b> <i>|</i> <span>Computer History Museum</span> (2017 - 2018): workshops for 1,000+ students and volunteers.</li>
 </ul>
 <h2>Education</h2>
 <ul>
-<li><b>Northwestern University</b> | Learning Sciences graduate coursework (Evanston, IL)</li>
-<li><b>University of California, San Diego</b> | B.S. NanoEngineering, Cum Laude (La Jolla, CA)</li>
-<li><b>Software engineering</b> | Hack Reactor Advanced Software Engineering Immersive; Deep Atlas Applied AI &amp; ML residency (Nov 2025)</li>
+<li><b>Northwestern University</b> <i>|</i> Learning Sciences graduate coursework (Evanston, IL)</li>
+<li><b>University of California, San Diego</b> <i>|</i> B.S. NanoEngineering, Cum Laude (La Jolla, CA)</li>
+<li><b>Hack Reactor</b> <i>|</i> Advanced Software Engineering Immersive</li>
+<li><b>Deep Atlas</b> <i>|</i> Applied AI &amp; ML residency (Nov 2025)</li>
 </ul>
 <h2>Skills &amp; Toolkits</h2>
 <ul>
-<li><b>Technical Toolkit:</b> TypeScript, Claude Agent SDK, LLM model testing, Prisma, Python, JavaScript, React, Next.js, Node.js, Snowflake, SQL, Postgres, ETL Pipelines, REST APIs, Webhooks, CI/CD (GitHub Actions), Git/GitHub, observability (Chronosphere), Rootly</li>
+<li><b>Technical Toolkit:</b> TypeScript, Claude Agent SDK, LLM model testing, Prisma, Python, JavaScript, React, Next.js, Node.js, Snowflake, SQL, Postgres, ETL pipelines, REST APIs, webhooks, CI/CD (GitHub Actions), Git/GitHub, observability (Chronosphere), Rootly</li>
 <li><b>Leadership &amp; Management:</b> Performance management &amp; promotions, org design / domain boundaries, mentorship, incident management, production readiness (observability, alerting, on-call)</li>
-<li><b>Integrations:</b> Partner Engineering, merchant and partner integrations (Shopify, Magento, WooCommerce, SFCC, REST APIs, webhooks), technical account support, incident communications, ETL and data pipelines</li>
+<li><b>Integrations:</b> Partner engineering, merchant and partner integrations (Shopify, Magento, WooCommerce, Salesforce Commerce Cloud, REST APIs, webhooks), technical account support, incident communications, ETL and data pipelines</li>
 </ul>
 </main>
 </body>

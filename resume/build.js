@@ -3,7 +3,6 @@
 //   RESUME_PHONE="..." node resume/build.js out.pdf        a private copy with it
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
-const picture = require('./picture');
 
 const FONTS = 'https://fonts.googleapis.com/css2?family=Fraunces:SOFT,opsz,wght@100,144,400&family=Instrument+Sans:wght@400;500;600;700';
 
@@ -28,7 +27,6 @@ async function fontCss() {
   const phone = process.env.RESUME_PHONE;
   const html = fs.readFileSync(path.join(__dirname, 'resume.html'), 'utf8')
     .replace('<!--PHONE-->', () => (phone ? `${phone} &nbsp;|&nbsp; ` : ''))
-    .replace('<!--PICTURE-->', () => picture.header(126))
     .replace('<style>', await fontCss().then(css => () => `<style>\n${css}`));
   const browser = await chromium.launch();
   const page = await browser.newPage();
