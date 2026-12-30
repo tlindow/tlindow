@@ -35,11 +35,11 @@
 
 ### 🛠️ Building: Tinker
 
-Tinker is a developer tool for onboarding enterprise engineering teams. Engineers learn a codebase by answering questions on their team's own GitHub repositories, and their answers become commits on a pull request.
+Tinker is an AI tool in beta that helps engineers understand a codebase before they change it. It asks questions about real code, checks the answers and can draft a pull request from them. I'm the founder and sole engineer, and so far I've used it on my own repositories.
 
-- Live on web, Mac and iOS (TestFlight). A Claude Agent SDK worker writes and tests code changes in an isolated sandbox, and the engineer decides what to merge.
-- Runs on models from Anthropic, OpenAI and xAI with automatic fallback, and has its own MCP server with OAuth.
-- Evals set the direction: a concept-tracking model scored 55.8% on 2,303 cases from a public education dataset, below a standard baseline (56.8%), so tracking is used to evaluate onboarding flows rather than to grade answers.
+- **Platforms:** web, Mac and iOS (TestFlight beta), built on the Claude Agent SDK.
+- **Evaluation:** I tested my own model for tracking what a learner understands on 2,303 cases from a public education dataset. It scored 55.8% and simple logistic regression scored 70.7%, so I dropped mine.
+- **Production:** I moved the production database from Neon to PlanetScale. The first two attempts stopped before copying data. The third copied and verified all 58 tables in 14 seconds.
 
 Code lives in the [lindow-labs](https://github.com/lindow-labs) org.
 
