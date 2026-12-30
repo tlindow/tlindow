@@ -25,14 +25,13 @@ h3 { font-size: 9.6pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; c
 h3 i { font-style: normal; font-weight: 400; color: var(--forest); }
 h3 span { font-weight: 500; color: var(--forest); }
 .meta { font-size: 8pt; color: #5F6B60; line-height: 1.4; break-after: avoid; }
-.scope { margin: 3px 0; color: var(--deep); break-inside: avoid; break-after: avoid; }
+.scope { margin: 4px 0 4px; padding: 4pt 7pt; border-radius: 8px; background: #EEF3EC; break-inside: avoid; break-after: avoid; }
 .scope b { font-size: 7.2pt; font-weight: 600; letter-spacing: 0.08em; margin-right: 2px; }
 ul { list-style: none; }
 li { padding-left: 11px; margin-bottom: 2px; break-inside: avoid; }
 li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 6px 0 -10px; vertical-align: 1px; border-radius: 50%; background: var(--forest); }
 li b { font-weight: 600; color: var(--deep); }
-.strip { height: 20px; margin: 0 -0.42in 22px; background: var(--deep); break-before: page; }
-.strip + .role { margin-top: 0; }
+.page { break-before: page; padding-top: 0.42in; margin-top: 0; }
 .nb { white-space: nowrap; }
 h3 .nb { font: inherit; color: inherit; }
 </style>
@@ -68,8 +67,7 @@ h3 .nb { font: inherit; color: inherit; }
 <li><b>Incident communications:</b> Raised enterprise merchant emails sent within the 15-minute SLA from near zero to ~70% with a web tool showing responders whom to email and when, plus Rootly automations in Slack. Owned Partner Engineering on-call for more than a year across my team and ~10 Technical Account Management engineers.</li>
 </ul>
 </section>
-<div class="strip"></div>
-<section class="role">
+<section class="role page">
 <h3>Developer Support Engineering Manager, Partner Engineering <i>|</i> <span>Affirm</span></h3>
 <p class="meta">San Diego, CA (Remote) &nbsp;|&nbsp; Jul 2021 - Mar 2025</p>
 <p class="scope"><b>SCOPE:</b> Grew the team from 1 to 9 engineers (all SWEs by early 2025), building and running tooling for Affirm's merchant and partner integrations: per-merchant observability and alerting, Snowflake availability reporting for the Amazon partnership, and partner REST API and webhook support.</p>
