@@ -4,7 +4,7 @@
 const { chromium } = require('playwright');
 const fs = require('fs'), path = require('path');
 
-const FONTS = 'https://fonts.googleapis.com/css2?family=Fraunces:SOFT,opsz,wght@100,144,400&family=Instrument+Sans:wght@400;500;600;700&family=Hanken+Grotesk:wght@200';
+const FONTS = 'https://fonts.googleapis.com/css2?family=Fraunces:SOFT,opsz,wght@100,144,400&family=Instrument+Sans:wght@400;500;600;700';
 
 // A plain client name gets one TrueType file per weight. Variable fonts would be
 // embedded as Type 3, which bloats the PDF and trips up resume parsers.
@@ -17,7 +17,7 @@ async function get(url) {
 async function fontCss() {
   let css = String(await get(FONTS));
   const urls = css.match(/https:[^)]+\.ttf/g) || [];
-  if (urls.length !== 6) throw new Error(`Expected 6 font files, got ${urls.length}`);
+  if (urls.length !== 5) throw new Error(`Expected 5 font files, got ${urls.length}`);
   for (const url of urls) css = css.replace(url, `data:font/ttf;base64,${(await get(url)).toString('base64')}`);
   return css;
 }
