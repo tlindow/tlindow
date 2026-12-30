@@ -9,7 +9,7 @@
 @page { size: Letter; margin: 0.5in; background: #FFFDF7; }
 @page { @bottom-right { content: "Tyler Lindow | Page " counter(page); font: 400 8pt "Instrument Sans", sans-serif; color: #444; } }
 @page :first { @bottom-right { content: none; } }
-:root { --forest: #2D5A3D; --deep: #234731; --ink: #000; --muted: #444; }
+:root { --ink: #000; --muted: #444; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { background: #FFFDF7; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 body { color: var(--ink); font: 400 9pt/1.42 "Instrument Sans", sans-serif; font-feature-settings: "calt" 0; }
@@ -31,8 +31,8 @@ h3 span { font-weight: 500; color: var(--ink); }
 .scope b { font-size: 7.6pt; font-weight: 600; letter-spacing: 0.08em; margin-right: 2px; }
 ul { list-style: none; margin-left: 12px; }
 li { text-wrap: pretty; padding-left: 11px; margin-bottom: 2px; break-inside: avoid; }
-li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 6px 0 -10px; vertical-align: 1px; border-radius: 50%; background: var(--forest); }
-li b { font-weight: 500; color: var(--deep); }
+li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 6px 0 -10px; vertical-align: 1px; border-radius: 50%; background: var(--ink); }
+li b { font-weight: 500; }
 .page { break-before: page; margin-top: 0; }
 .nb { white-space: nowrap; }
 h3 .nb { font: inherit; color: inherit; }
