@@ -5,33 +5,35 @@
 <title>Tyler Lindow - Resume</title>
 <style>
 /* calt is off so resume parsers read phone numbers and dates in full. */
-@page { size: Letter; margin: 0; }
-:root { --forest: #2D5A3D; --deep: #234731; --paper: #FFFDF7; --ink: #1F1D1A; }
+/* Margins stay inside what office printers can reach, and the paper is left white. */
+@page { size: Letter; margin: 0.5in; }
+@page { @bottom-right { content: "Tyler Lindow | Page " counter(page); font: 400 8pt "Instrument Sans", sans-serif; color: #444; } }
+@page :first { @bottom-right { content: none; } }
+:root { --forest: #2D5A3D; --deep: #234731; --ink: #000; --muted: #444; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { background: var(--paper); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-body { background: var(--paper); color: var(--ink); font: 400 8.5pt/1.42 "Instrument Sans", sans-serif; font-feature-settings: "calt" 0; }
-main { padding: 0 0.42in; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { color: var(--ink); font: 400 9pt/1.42 "Instrument Sans", sans-serif; font-feature-settings: "calt" 0; }
 h1, h2 { font-family: Fraunces, serif; font-weight: 400; letter-spacing: -0.015em; }
-header { padding: 0.42in 0.42in 0; color: #555; }
-h1 { font-size: 29pt; line-height: 1; color: var(--ink); }
-.sub { font-size: 8.2pt; font-weight: 600; color: var(--ink); line-height: 1.4; margin-top: 7px; }
-.contact { font-size: 8pt; margin-top: 7px; line-height: 1.5; }
+header { color: var(--muted); }
+h1 { font-size: 30pt; line-height: 1; color: var(--ink); }
+.sub { font-size: 8.7pt; font-weight: 600; color: var(--ink); line-height: 1.4; margin-top: 7px; }
+.contact { font-size: 8.5pt; margin-top: 7px; line-height: 1.5; }
 a { color: inherit; text-decoration: underline; text-underline-offset: 1.5px; }
 .summary { margin-top: 12px; }
-h2 { font-size: 15pt; line-height: 1.1; color: var(--forest); margin-top: 12px; padding-bottom: 3.5pt; border-bottom: 1px solid var(--forest); break-after: avoid; }
+h2 { font-size: 16pt; line-height: 1.1; color: var(--forest); margin-top: 12px; padding-bottom: 3.5pt; border-bottom: 1px solid var(--forest); break-after: avoid; }
 h2 + ul { margin-top: 5px; }
 .role { margin-top: 8px; }
-h3 { font-size: 9.6pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; color: var(--deep); break-after: avoid; }
+h3 { font-size: 10.2pt; font-weight: 600; line-height: 1.3; margin-bottom: 1px; color: var(--deep); break-after: avoid; }
 h3 i { font-style: normal; font-weight: 400; color: var(--forest); }
 h3 span { font-weight: 500; color: var(--forest); }
-.meta { font-size: 8pt; color: #5F6B60; line-height: 1.4; break-after: avoid; }
-.scope { margin: 4px 0 4px; padding: 4pt 7pt; border-radius: 8px; background: #EEF3EC; break-inside: avoid; break-after: avoid; }
-.scope b { font-size: 7.2pt; font-weight: 600; letter-spacing: 0.08em; margin-right: 2px; }
+.meta { font-size: 8.5pt; color: var(--muted); line-height: 1.4; break-after: avoid; }
+.scope { margin: 4px 0 4px; padding: 4pt 7pt; border-radius: 8px; background: #EEF3EC; border: 0.5pt solid #9DB3A2; break-inside: avoid; break-after: avoid; }
+.scope b { font-size: 7.6pt; font-weight: 600; letter-spacing: 0.08em; margin-right: 2px; }
 ul { list-style: none; }
-li { padding-left: 11px; margin-bottom: 2px; break-inside: avoid; }
+li { text-wrap: pretty; padding-left: 11px; margin-bottom: 2px; break-inside: avoid; }
 li::before { content: ""; display: inline-block; width: 4px; height: 4px; margin: 0 6px 0 -10px; vertical-align: 1px; border-radius: 50%; background: var(--forest); }
 li b { font-weight: 600; color: var(--deep); }
-.page { break-before: page; padding-top: 0.42in; margin-top: 0; }
+.page { break-before: page; margin-top: 0; }
 .nb { white-space: nowrap; }
 h3 .nb { font: inherit; color: inherit; }
 </style>
