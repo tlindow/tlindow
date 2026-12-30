@@ -5,13 +5,13 @@
 <title>Tyler Lindow - Resume</title>
 <style>
 /* calt is off so resume parsers read phone numbers and dates in full. */
-/* Margins stay inside what office printers can reach, and the paper is left white. */
-@page { size: Letter; margin: 0.5in; }
+/* Margins stay inside what office printers can reach. */
+@page { size: Letter; margin: 0.5in; background: #FFFDF7; }
 @page { @bottom-right { content: "Tyler Lindow | Page " counter(page); font: 400 8pt "Instrument Sans", sans-serif; color: #444; } }
 @page :first { @bottom-right { content: none; } }
 :root { --forest: #2D5A3D; --deep: #234731; --ink: #000; --muted: #444; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+html { background: #FFFDF7; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 body { color: var(--ink); font: 400 9pt/1.42 "Instrument Sans", sans-serif; font-feature-settings: "calt" 0; }
 h1, h2 { font-family: Fraunces, serif; font-weight: 400; letter-spacing: -0.015em; }
 header { color: var(--muted); }
