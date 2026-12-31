@@ -27,7 +27,7 @@
 
 - **Role:** Engineering manager who makes software reliable in production. Founder of Tinker at Lindow Labs.
 - **Looking for:** Engineering manager roles in applied AI and fintech, especially forward deployed and solutions engineering teams.
-- **Location:** San Diego, CA 📍 · Open to Seattle, SF, LA, NY and Portland
+- **Location:** San Diego, CA 📍 · Relocating to San Francisco
 - **Pronouns:** he/him
 - **Supports:** 🏳️‍🌈 LGBTQ+ · 👩 Women in Tech · ✊🏾 BIPOC · ♿ Differently Abled
 
@@ -47,8 +47,9 @@ Code lives in the [lindow-labs](https://github.com/lindow-labs) org.
 
 ### 📈 Before Tinker: Affirm (2019 to 2026)
 
-Grew and led teams of up to 9 engineers across Affirm's merchant and partner platforms.
+Grew a team from 1 to 9 engineers across Affirm's merchant and partner platforms.
 
+- Raised roadmap time from ~10-20% to 50%+, in part by coaching support to resolve questions without my engineers.
 - Raised Merchant Portal availability from ~99.7% to 99.9% in Q4 2025, with zero Black Friday / Cyber Monday incidents.
 - Cut outage detection at higher-transaction merchants from ~1 hour to under 5 minutes with per-merchant dashboards and alerting.
 - Unblocked Affirm's launch as QuickBooks Payments' exclusive pay-over-time partner; my team shipped 3 production fixes and the partnership ramped in Q1 2026.
